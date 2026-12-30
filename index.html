@@ -23,26 +23,40 @@ header{position:relative;min-height:min(780px,96vh);display:flex;flex-direction:
 nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);font-weight:500;text-decoration:none;padding:10px 0;min-height:44px}nav a:hover{text-decoration:underline}
 .hello{z-index:2;max-width:620px;padding:36px 0 28px}.hello h1{font-size:clamp(60px,8.6vw,118px);line-height:.88}
 .hello p{font-size:clamp(18px,1.7vw,21px);margin-top:22px;max-width:31em}
-.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none}.go a:first-child{background:var(--ink);color:var(--bg)}
-.rise{display:flex;align-items:flex-end;gap:14px;margin-right:calc(-1*max(5vw,16px));height:350px}
-.rise div{flex:1;padding:14px 16px;display:flex;flex-direction:column}.rise .n{font-size:clamp(52px,8vw,104px)}.rise small{font-size:15px;line-height:1.35;margin-top:4px}
-.rise{position:relative}.what{position:absolute;left:0;top:0;width:calc(50% - 7px);height:43%;display:flex;align-items:flex-end;padding:0 0 12px;font-weight:600;font-size:clamp(15px,1.4vw,18px);line-height:1.3}
-.r1{height:57%;background:var(--bar)}.r2{height:100%;background:var(--hot);color:#120d0b}
-.cap{padding:14px 0 18px;color:var(--soft);font-size:15px;max-width:60em}
-@media(min-width:900px){header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:40px}nav{grid-column:1/-1}.hello{align-self:center}.rise{height:100%;grid-column:2;grid-row:2/4;margin-top:20px}.cap{grid-column:1}}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 18px;border:2px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none}.go a:first-child{background:var(--ink);color:var(--bg)}
+.dt{background:var(--hot);color:#120d0b;margin:0 calc(-1*max(5vw,16px));padding:22px max(5vw,16px) 26px}
+.dt h2{font:600 17px/1.4 "Instrument Sans",system-ui,sans-serif;margin:0 0 14px;max-width:44em;text-wrap:pretty}
+.dt ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.dt li{border-top:2px solid #120d0b;padding:10px 0 16px;font-size:15px;line-height:1.35}.dt .n{display:block;font-size:clamp(24px,2.5vw,36px);margin-bottom:5px;white-space:nowrap}.ar{margin:0 .12em;font-family:"Instrument Sans",system-ui,sans-serif;font-size:.75em}
+.dt li:first-child{grid-column:1/-1}.dt li:first-child .n{font-size:clamp(52px,5.4vw,80px)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:560px){.dt ul{grid-template-columns:repeat(3,minmax(0,1fr))}.dt li:first-child{grid-column:span 2}}
+@media(min-width:1000px){header{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,11fr);grid-template-rows:auto 1fr;column-gap:48px}.hello{align-self:center}.dt{grid-column:2;grid-row:1/3;margin-left:0;margin-top:-24px;padding:26px max(3vw,16px) 22px 32px;display:flex;flex-direction:column;justify-content:center}}
 </style>
 <header>
 <nav aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <div class="hello"><h1>Samyak Kasliwal</h1>
 <p>Product and data analyst. I work out why a number moved, then help people act on it. IIT (BHU) Varanasi, 2026.</p>
 <div class="go"><a href="#work">See projects</a><a href="https://drive.google.com/file/d/1ZflURjf5dQqBuI4XxkxrV00iWQ8YegJy/view">Resume</a><a href="https://www.linkedin.com/in/samyak-kasliwal-4196a724b/">LinkedIn</a><a href="https://github.com/samyakkasliwal123">GitHub</a></div></div>
-<div class="rise" role="img" aria-label="Courier partners booking parcels digitally at DTDC rose from 34% in August 2026, when I took over, to 60% in December 2026"><p class="what">Courier partners who book parcels digitally, before and after I led the switch</p><div class="r1"><span class="n">34%</span><small>of partners in August 2026, when I took over</small></div><div class="r2"><span class="n">60%</span><small>of partners in December 2026, four months later</small></div></div>
-<p class="cap">At DTDC, a courier company, 16,000 partner outlets book parcels for customers. Many were reluctant to go digital. I led the campaign to bring them on board, linking them with 7 internal teams.</p>
+<section class="dt" aria-labelledby="dth"><h2 id="dth">My results at DTDC, a courier company whose partner outlets book parcels for customers. May to December 2026.</h2><ul>
+<li><span class="n">34%<span class="ar" aria-hidden="true">→</span><span class="vh"> to </span>60%</span>of 16,000 partners booking parcels digitally. I led the switch over 4 months.</li>
+<li><span class="n">₹10 crore</span>extra revenue in 4 months, after I sorted partners into 6 tiers</li>
+<li><span class="n">2 hr<span class="ar" aria-hidden="true">→</span><span class="vh"> to </span>10 min</span>spent at the branch to book a parcel</li>
+<li><span class="n">10%</span>lower operating costs from digital booking</li>
+<li><span class="n">32%</span>more revenue per kg carried, in 6 months</li>
+<li><span class="n">87%<span class="ar" aria-hidden="true">→</span><span class="vh"> to </span>95%</span>vehicle use, in 6 months</li>
+<li><span class="n">₹1,600 crore</span>of revenue tracked in my 4 dashboards, over 441 delivery routes</li>
+<li><span class="n">16,000</span>partners covered by the survey I ran nationwide</li>
+<li><span class="n">₹5 crore</span>lost on unused booking slips, by 80% of partners</li>
+<li><span class="n">Zero</span>losses in a one-month pilot of the shared slips I helped design</li>
+<li><span class="n">88%</span>accurate model of who may leave, built by the tech team. I studied trends since 2018 and 6 causes.</li>
+</ul></section>
 </header>
 
 <style>
 .p{display:grid;gap:22px 56px;padding:36px 0;border-top:1px solid var(--line)}.p p{margin-top:14px;max-width:62ch}.p .m{color:var(--soft);font-size:15px;margin-top:10px}.p a{display:inline-block;margin-top:14px;padding:10px 0;font-weight:600}
-.c b{display:block;font-weight:600;margin-bottom:12px}.c div{display:grid;grid-template-columns:8.6em minmax(0,1fr) 4em;gap:10px;align-items:center;margin:8px 0;font-size:15px}.c i{display:block;height:30px;background:var(--bar)}.c .h i{background:var(--hot)}.c span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.c small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
+.c b{display:block;font-weight:600;margin-bottom:12px}.c div{display:grid;grid-template-columns:8.6em minmax(0,1fr) 5.6em;gap:10px;align-items:center;margin:8px 0;font-size:15px}.c i{display:block;height:30px;background:var(--bar)}.c .h i{background:var(--hot)}.c span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.c small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
+.c+.c{margin-top:26px}
 .two{display:flex;flex-wrap:wrap;gap:0 28px}
 .also{border-top:1px solid var(--line);padding-top:30px}.also ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:22px 40px}.also a{font-weight:600;display:inline-block;padding:6px 0}
 @media(min-width:900px){.p{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.also ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -63,27 +77,27 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 <p>Setup takes minutes, but approval can take weeks, and developers often find out late. I built OAuth Compass, a live tool that shows the steps, the hands-on time and the approval wait. It has eight checked guides and uses AI to write new ones, with sources and open questions marked.</p>
 <p class="m">Working product. Next.js, TypeScript, Gemini. The Google figure is an outside estimate; the others are the longest times quoted in official docs, checked December 2026.</p>
 <div class="two"><a href="https://oauth-compass-xi.vercel.app">Try OAuth Compass</a><a href="https://github.com/samyakkasliwal123/oauth-compass">See the code</a></div></div>
-<div class="c" data-max="12" data-t="Approval wait, up to this many weeks" data-u="" data-r="Slack listing,12,h|Google full Drive,6|Notion listing,2"></div></article>
+<div class="c" data-max="12" data-t="Longest wait for approval" data-u=" weeks" data-r="Slack app store,12,h|Full Google Drive,6|Notion app store,2"></div></article>
 <article class="p"><div><h3>Why Matiks players stop coming back</h3>
 <p>Only about 14% of this brain-games app's monthly players play on a given day. The biggest gap I found was the broken streak, which goes back to zero with no way to recover. I proposed three fixes, each with a test plan.</p>
 <p class="m">Product teardown, December 2026. Ideas are untested. Not affiliated with Matiks.</p>
 <a href="https://github.com/samyakkasliwal123/Matiks">Read the Matiks teardown</a></div>
-<div class="c" data-max="363" data-t="Cost of one year of Matiks Pro" data-p="$" data-u="" data-r="Paid weekly,363,h|Paid yearly,48"></div></article>
+<div class="c" data-max="2.2" data-t="Matiks players, September 2026" data-u=" million" data-r="In the month,2.2|On a given day,0.3,h"></div></article>
 <article class="p"><div><h3>Letting AI shop without losing control</h3>
 <p>People like AI's help with shopping but stop it at the payment. I designed Parchi, a short written slip that both sides agree before AI buys. If the AI breaks the slip, the AI service pays. It comes with a working prototype.</p>
 <p class="m">Product concept, review analysis, JavaScript prototype. Survey data from Visa, December 2026: “let it pay” means without approval.</p>
 <a href="https://github.com/samyakkasliwal123/Parchi-Case">Read the Parchi case</a></div>
 <div class="c" data-max="93" data-t="Indian respondents on AI shopping" data-u="%" data-r="Open to using it,93|Would let it pay,20,h"></div></article>
 <article class="p"><div><h3>Getting working professionals to order from Zomato more often</h3>
-<p>Our team broke the problem into four drivers, built three customer profiles and ranked six feature ideas. The plan won the gold medal at PMX, IIT Guwahati, among 1,800+ teams.</p>
-<p class="m">Product case study, team project. Not affiliated with Zomato.</p>
+<p>Our team ranked six feature ideas and picked four, led by ordering with friends. We estimated the plan could take people from 2 to 3 orders a month to 7 to 8. It won the gold medal at PMX, IIT Guwahati, among 1,800+ teams.</p>
+<p class="m">Product case study, team project. Figures are our estimates, not measured results. Not affiliated with Zomato.</p>
 <a href="https://github.com/samyakkasliwal123/Zomato-Case">Read the Zomato case</a></div>
-<div class="c" data-max="6.6" data-t="Feature priority score (RICE)" data-u="" data-r="Friend circles,6.3,h|Group ordering,6.0,h|Curated meals,3.4|Repeat orders,3.15|Diet meals,2.1|Pay later,0.75"></div></article>
+<div class="c" data-max="7.5" data-t="Orders per person each month" data-u="" data-r="Before,2.5,,2 to 3|With our plan,7.5,h,7 to 8"></div></article>
 <article class="p"><div><h3>Neighbourhood stores as delivery partners for Meesho</h3>
-<p>Our team modelled what happens if local kirana stores make the last delivery. In semi-urban areas it came out 33% cheaper per parcel with 58% shorter trips, so we proposed a pilot in two cities.</p>
+<p>Our team modelled what happens if local kirana stores make the last delivery. In semi-urban areas it came out 33% cheaper per parcel with 58% shorter trips, so we proposed a pilot there, in two cities. Rural areas came out slightly costlier.</p>
 <p class="m">Strategy case study, team project. Not affiliated with Meesho.</p>
 <a href="https://github.com/samyakkasliwal123/Meesho-Kirana-Case">Read the Meesho case</a></div>
-<div class="c" data-max="23" data-t="Modelled cost per parcel" data-p="₹" data-u="" data-r="Today,20.00|Dense urban,10.00|Semi-urban,13.36,h|Rural,21.29"></div></article>
+<div><div class="c" data-max="20" data-t="Cost per parcel, semi-urban areas" data-p="₹" data-u="" data-r="Riders today,20.00|Local stores,13.36,h"></div><div class="c" data-max="6" data-t="Average trip, semi-urban areas" data-u=" km" data-r="Riders today,6|Local stores,2.5,h"></div></div></article>
 <div class="also"><h3>Also built</h3><ul>
 <li><a href="https://github.com/samyakkasliwal123/TheChauka">The Chauka</a><br>An online store for a homemade snacks brand in Jaipur, from menu to checkout.</li>
 <li><a href="https://github.com/samyakkasliwal123/Ai-Powered-SQL-Generator">AI-powered SQL generator</a><br>Turns questions in plain English into SQL queries.</li></ul></div>
@@ -133,6 +147,6 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 <div class="l"><a href="mailto:samyak.kasliwal.tech@gmail.com">samyak.kasliwal.tech@gmail.com</a><a href="https://www.linkedin.com/in/samyak-kasliwal-4196a724b/">LinkedIn</a><a href="https://github.com/samyakkasliwal123">GitHub</a></div></div></footer>
 <script>{
 for(const c of document.querySelectorAll('.c')){const d=c.dataset;
-c.innerHTML=`<b>${d.t}</b>`+d.r.split('|').map(x=>{const[l,v,h]=x.split(',');return`<div class="${h||''}"><span>${l}</span><i style="width:${v/d.max*100}%"></i><span>${d.p||''}${v}${d.u}</span></div>`}).join('')}
+c.innerHTML=`<b>${d.t}</b>`+d.r.split('|').map(x=>{const[l,v,h,w]=x.split(',');return`<div class="${h||''}"><span>${l}</span><i style="width:${v/d.max*100}%"></i><span>${w||(d.p||'')+v+d.u}</span></div>`}).join('')}
 }</script>
 </body></html>
