@@ -34,7 +34,7 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 @media(min-width:1000px){header{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,11fr);grid-template-rows:auto 1fr;column-gap:48px}.hello{align-self:center}.dt{grid-column:2;grid-row:1/3;margin-left:0;margin-top:-24px;padding:26px max(3vw,16px) 22px 32px;display:flex;flex-direction:column;justify-content:center}}
 </style>
 <header>
-<nav aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <div class="hello"><h1>Samyak Kasliwal</h1>
 <p>Product and data analyst. I work out why a number moved, then help people act on it. IIT (BHU) Varanasi, 2026.</p>
 <div class="go"><a href="#work">See projects</a><a href="https://drive.google.com/file/d/1ZflURjf5dQqBuI4XxkxrV00iWQ8YegJy/view">Resume</a><a href="https://www.linkedin.com/in/samyak-kasliwal-4196a724b/">LinkedIn</a><a href="https://github.com/samyakkasliwal123">GitHub</a></div></div>
@@ -53,67 +53,18 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 </ul></section>
 </header>
 
-<style>
-.p{display:grid;gap:22px 56px;padding:36px 0;border-top:1px solid var(--line)}.p p{margin-top:14px;max-width:62ch}.p .m{color:var(--soft);font-size:15px;margin-top:10px}.p a{display:inline-block;margin-top:14px;padding:10px 0;font-weight:600}
-.c b{display:block;font-weight:600;margin-bottom:12px}.c div{display:grid;grid-template-columns:8.6em minmax(0,1fr) 5.6em;gap:10px;align-items:center;margin:8px 0;font-size:15px}.c i{display:block;height:30px;background:var(--bar)}.c .h i{background:var(--hot)}.c span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.c small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
-.c+.c{margin-top:26px}
-.two{display:flex;flex-wrap:wrap;gap:0 28px}
-.also{border-top:1px solid var(--line);padding-top:30px}.also ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:22px 40px}.also a{font-weight:600;display:inline-block;padding:6px 0}
-@media(min-width:900px){.p{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.also ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
 <main>
-<section class="band" id="work"><div class="in"><h2>Projects</h2>
-<article class="p"><div><h3>One courier was late twice as often as the best one</h3>
-<p>Customers were unhappy in the festive season. I traced it to late deliveries and found that one courier stood out in every city tier. I estimated that fixing that courier would cut late deliveries by about 20%.</p>
-<p class="m">SQL, Python, significance testing. Simulated data, fictional company.</p>
-<a href="https://github.com/samyakkasliwal123/Festive-delivery-analysis">Read the festive delivery analysis</a></div>
-<div class="c" data-max="45" data-t="Orders delivered late" data-u="%" data-r="Courier A,20.8|Courier B,42.4,h|Courier C,28.2"></div></article>
-<article class="p"><div><h3>Which loans are likely to default</h3>
-<p>I built and compared four models on 42,535 LendingClub loans, tested them on loans issued later than the training data, and turned the scores into three risk bands a lender can use.</p>
-<p class="m">Python, XGBoost, SHAP, SQL, Streamlit. ROC-AUC 0.703 on the later loans.</p>
-<a href="https://github.com/samyakkasliwal123/credit-risk-analysis">Read the credit risk project</a></div>
-<div class="c" data-max="42" data-t="Loans that defaulted, by risk band" data-u="%" data-r="Low risk,9.1|Medium risk,22.0|High risk,38.3,h"></div></article>
-<article class="p"><div><h3>What it really takes to connect an app to an AI agent</h3>
-<p>Setup takes minutes, but approval can take weeks, and developers often find out late. I built OAuth Compass, a live tool that shows the steps, the hands-on time and the approval wait. It has eight checked guides and uses AI to write new ones, with sources and open questions marked.</p>
-<p class="m">Working product. Next.js, TypeScript, Gemini. The Google figure is an outside estimate; the others are the longest times quoted in official docs, checked December 2026.</p>
-<div class="two"><a href="https://oauth-compass-xi.vercel.app">Try OAuth Compass</a><a href="https://github.com/samyakkasliwal123/oauth-compass">See the code</a></div></div>
-<div class="c" data-max="12" data-t="Longest wait for approval" data-u=" weeks" data-r="Slack app store,12,h|Full Google Drive,6|Notion app store,2"></div></article>
-<article class="p"><div><h3>Why Matiks players stop coming back</h3>
-<p>Only about 14% of this brain-games app's monthly players play on a given day. The biggest gap I found was the broken streak, which goes back to zero with no way to recover. I proposed three fixes, each with a test plan.</p>
-<p class="m">Product teardown, December 2026. Ideas are untested. Not affiliated with Matiks.</p>
-<a href="https://github.com/samyakkasliwal123/Matiks">Read the Matiks teardown</a></div>
-<div class="c" data-max="2.2" data-t="Matiks players, September 2026" data-u=" million" data-r="In the month,2.2|On a given day,0.3,h"></div></article>
-<article class="p"><div><h3>Letting AI shop without losing control</h3>
-<p>People like AI's help with shopping but stop it at the payment. I designed Parchi, a short written slip that both sides agree before AI buys. If the AI breaks the slip, the AI service pays. It comes with a working prototype.</p>
-<p class="m">Product concept, review analysis, JavaScript prototype. Survey data from Visa, December 2026: “let it pay” means without approval.</p>
-<a href="https://github.com/samyakkasliwal123/Parchi-Case">Read the Parchi case</a></div>
-<div class="c" data-max="93" data-t="Indian respondents on AI shopping" data-u="%" data-r="Open to using it,93|Would let it pay,20,h"></div></article>
-<article class="p"><div><h3>Getting working professionals to order from Zomato more often</h3>
-<p>Our team ranked six feature ideas and picked four, led by ordering with friends. We estimated the plan could take people from 2 to 3 orders a month to 7 to 8. It won the gold medal at PMX, IIT Guwahati, among 1,800+ teams.</p>
-<p class="m">Product case study, team project. Figures are our estimates, not measured results. Not affiliated with Zomato.</p>
-<a href="https://github.com/samyakkasliwal123/Zomato-Case">Read the Zomato case</a></div>
-<div class="c" data-max="7.5" data-t="Orders per person each month" data-u="" data-r="Before,2.5,,2 to 3|With our plan,7.5,h,7 to 8"></div></article>
-<article class="p"><div><h3>Neighbourhood stores as delivery partners for Meesho</h3>
-<p>Our team modelled what happens if local kirana stores make the last delivery. In semi-urban areas it came out 33% cheaper per parcel with 58% shorter trips, so we proposed a pilot there, in two cities. Rural areas came out slightly costlier.</p>
-<p class="m">Strategy case study, team project. Not affiliated with Meesho.</p>
-<a href="https://github.com/samyakkasliwal123/Meesho-Kirana-Case">Read the Meesho case</a></div>
-<div><div class="c" data-max="20" data-t="Cost per parcel, semi-urban areas" data-p="₹" data-u="" data-r="Riders today,20.00|Local stores,13.36,h"></div><div class="c" data-max="6" data-t="Average trip, semi-urban areas" data-u=" km" data-r="Riders today,6|Local stores,2.5,h"></div></div></article>
-<div class="also"><h3>Also built</h3><ul>
-<li><a href="https://github.com/samyakkasliwal123/TheChauka">The Chauka</a><br>An online store for a homemade snacks brand in Jaipur, from menu to checkout.</li>
-<li><a href="https://github.com/samyakkasliwal123/Ai-Powered-SQL-Generator">AI-powered SQL generator</a><br>Turns questions in plain English into SQL queries.</li></ul></div>
-</div></section>
-
 <style>
-#experience{background:var(--hot);color:#120d0b}.j{display:grid;gap:6px 40px;padding:28px 0;border-top:2px solid #120d0b}.j ul{margin:0;padding-left:20px;max-width:66ch}.j li{margin-bottom:10px}
+.j{display:grid;gap:6px 40px;padding:28px 0;border-top:1px solid var(--line)}.j ul{margin:0;padding-left:20px;max-width:66ch}.j li{margin-bottom:10px}
 @media(min-width:900px){.j{grid-template-columns:minmax(0,2fr) minmax(0,5fr)}}
 </style>
 <section class="band" id="experience"><div class="in"><h2>Experience</h2>
 <div class="j"><div><h3>DTDC</h3><p>Analyst<br>May to Dec 2026</p></div><ul>
-<li>Surveyed <b>16,000</b> courier partners nationwide and found that <b>80%</b> lost money on unused booking slips, <b>₹5 crore</b> in all. Helped design shared slips, which had <b>zero</b> losses in a <b>one-month</b> pilot.</li>
-<li>Led the switch to digital booking. The share of partners using it rose from <b>34% to 60%</b> in <b>4 months</b>, time at the branch fell from <b>2 hours to 10 minutes</b>, and operating costs fell by <b>10%</b>.</li>
-<li>Grouped partners into <b>6</b> performance tiers and recommended removing discounts and adding penalties. This brought in <b>₹10 crore</b> of extra revenue in <b>4 months</b>.</li>
-<li>Built <b>4</b> dashboards tracking <b>₹1,600 crore</b> of revenue across <b>441</b> delivery routes. In <b>6 months</b>, vehicle use rose from <b>87% to 95%</b> and revenue per kg by <b>32%</b>.</li>
-<li>Studied booking trends since <b>2018</b> to spot partners likely to leave, supporting the tech team's prediction model (<b>88%</b> accurate). Planned fixes for the <b>6</b> main reasons partners left.</li></ul></div>
+<li>Led the digital booking campaign as the single point of contact between partners and <b>7</b> internal teams, winning over reluctant partners and removing what made the tool hard to use.</li>
+<li>Visited partners and ran the first survey at one branch, then took it nationwide. Booking slips were tied to one customer and wasted if unused, so I helped design shared slips that work for any customer.</li>
+<li>Ranked partners by performance to find those falling behind or breaking rules, then recommended ending their discounts and adding penalties.</li>
+<li>Reported revenue, parcels and weight for every delivery route to business leaders each day, showing which vehicles ran underfilled.</li>
+<li>Traced falling bookings, revenue and weight to spot partners likely to leave, and planned a response to each main reason.</li></ul></div>
 <div class="j"><div><h3>NullAxis.AI</h3><p>AI Developer Intern<br>Feb to May 2026</p></div><ul>
 <li>Built a pipeline that checks energy reports in Excel and flags figures that do not match.</li>
 <li>Built services that clean 5+ file formats and feed recurring reports, with unclear matches sent to an analyst for review.</li></ul></div>
@@ -123,6 +74,44 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 <div class="j"><div><h3>DRDO</h3><p>Machine Learning Researcher<br>Jan to May 2025</p></div><ul>
 <li>Tested an image-recognition model on 10 small devices, cutting compute time by 34% and memory use by 40%.</li></ul></div>
 </div></section>
+
+<style>
+.p{display:grid;gap:22px 56px;padding:36px 0;border-top:1px solid var(--line)}.p p{margin-top:14px;max-width:62ch}.p .m{color:var(--soft);font-size:15px;margin-top:10px}.p a{display:inline-block;margin-top:14px;padding:10px 0;font-weight:600}
+.c b{display:block;font-weight:600;margin-bottom:12px}.c div{display:grid;grid-template-columns:8.6em minmax(0,1fr) 5.6em;gap:10px;align-items:center;margin:8px 0;font-size:15px}.c i{display:block;height:30px;background:var(--bar)}.c .h i{background:var(--hot)}.c span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.c small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
+.c+.c{margin-top:26px}
+.two{display:flex;flex-wrap:wrap;gap:0 28px}
+.also{border-top:1px solid var(--line);padding-top:30px}.also ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:22px 40px}.also a{font-weight:600;display:inline-block;padding:6px 0}
+@media(min-width:900px){.p{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.also ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="work"><div class="in"><h2>Projects</h2>
+<article class="p"><div><h3>What it really takes to connect an app to an AI agent</h3>
+<p>Setup takes minutes, but approval can take weeks, and developers often find out late. I built OAuth Compass, a live tool that shows the steps, the hands-on time and the approval wait. It has eight checked guides and uses AI to write new ones, with sources and open questions marked.</p>
+<p class="m">Working product. Next.js, TypeScript, Gemini. The Google figure is an outside estimate; the others are the longest times quoted in official docs, checked December 2026.</p>
+<div class="two"><a href="https://oauth-compass-xi.vercel.app">Try OAuth Compass</a><a href="https://github.com/samyakkasliwal123/oauth-compass">See the code</a></div></div>
+<div class="c" data-max="12" data-t="Longest wait for approval" data-u=" weeks" data-r="Slack app store,12,h|Full Google Drive,6|Notion app store,2"></div></article>
+<article class="p"><div><h3>Which loans are likely to default</h3>
+<p>I built and compared four models on 42,535 LendingClub loans, tested them on loans issued later than the training data, and turned the scores into three risk bands a lender can use.</p>
+<p class="m">Python, XGBoost, SHAP, SQL, Streamlit. ROC-AUC 0.703 on the later loans.</p>
+<a href="https://github.com/samyakkasliwal123/credit-risk-analysis">Read the credit risk project</a></div>
+<div class="c" data-max="42" data-t="Loans that defaulted, by risk band" data-u="%" data-r="Low risk,9.1|Medium risk,22.0|High risk,38.3,h"></div></article>
+<article class="p"><div><h3>Getting working professionals to order from Zomato more often</h3>
+<p>Our team ranked six feature ideas and picked four, led by ordering with friends. We estimated the plan could take people from 2 to 3 orders a month to 7 to 8. It won the gold medal at PMX, IIT Guwahati, among 1,800+ teams.</p>
+<p class="m">Product case study, team project. Figures are our estimates, not measured results. Not affiliated with Zomato.</p>
+<a href="https://github.com/samyakkasliwal123/Zomato-Case">Read the Zomato case</a></div>
+<div class="c" data-max="7.5" data-t="Orders per person each month" data-u="" data-r="Before,2.5,,2 to 3|With our plan,7.5,h,7 to 8"></div></article>
+<article class="p"><div><h3>One courier was late twice as often as the best one</h3>
+<p>Customers were unhappy in the festive season. I traced it to late deliveries and found that one courier stood out in every city tier. I estimated that fixing that courier would cut late deliveries by about 20%.</p>
+<p class="m">SQL, Python, significance testing. Simulated data, fictional company.</p>
+<a href="https://github.com/samyakkasliwal123/Festive-delivery-analysis">Read the festive delivery analysis</a></div>
+<div class="c" data-max="45" data-t="Orders delivered late" data-u="%" data-r="Courier A,20.8|Courier B,42.4,h|Courier C,28.2"></div></article>
+<div class="also"><h3>Also built</h3><ul>
+<li><a href="https://github.com/samyakkasliwal123/Parchi-Case">Parchi</a><br>A way to let AI shop for you safely: both sides agree a short slip before it buys. Product concept with a working prototype.</li>
+<li><a href="https://github.com/samyakkasliwal123/Matiks">Matiks teardown</a><br>Why players of a brain-games app stop coming back, with three fixes and a test plan for each.</li>
+<li><a href="https://github.com/samyakkasliwal123/Meesho-Kirana-Case">Meesho delivery case</a><br>Neighbourhood stores as delivery partners. Our team estimated 33% lower cost per parcel in semi-urban areas.</li>
+<li><a href="https://github.com/samyakkasliwal123/TheChauka">The Chauka</a><br>An online store for a homemade snacks brand in Jaipur, from menu to checkout.</li>
+<li><a href="https://github.com/samyakkasliwal123/Ai-Powered-SQL-Generator">AI-powered SQL generator</a><br>Turns questions in plain English into SQL queries.</li></ul></div>
+</div></section>
+
 
 <style>
 .s{display:grid;gap:30px 56px}.s dt{font-weight:600;margin-top:18px}.s dt:first-child{margin-top:0}.s dd{margin:4px 0 0;color:var(--soft)}.s li{margin-bottom:12px}.s ul{padding-left:20px;margin:14px 0 0}
