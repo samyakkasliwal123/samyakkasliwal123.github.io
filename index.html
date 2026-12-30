@@ -42,8 +42,9 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 <style>
 .p{display:grid;gap:22px 56px;padding:36px 0;border-top:1px solid var(--line)}.p p{margin-top:14px;max-width:62ch}.p .m{color:var(--soft);font-size:15px;margin-top:10px}.p a{display:inline-block;margin-top:14px;padding:10px 0;font-weight:600}
 .c b{display:block;font-weight:600;margin-bottom:12px}.c div{display:grid;grid-template-columns:8.6em minmax(0,1fr) 4em;gap:10px;align-items:center;margin:8px 0;font-size:15px}.c i{display:block;height:30px;background:var(--bar)}.c .h i{background:var(--hot)}.c span:last-child{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.c small{display:block;color:var(--soft);font-size:14px;margin-top:10px}
+.two{display:flex;flex-wrap:wrap;gap:0 28px}
 .also{border-top:1px solid var(--line);padding-top:30px}.also ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:22px 40px}.also a{font-weight:600;display:inline-block;padding:6px 0}
-@media(min-width:900px){.p{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.also ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:900px){.p{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.also ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <main>
 <section class="band" id="work"><div class="in"><h2>Projects</h2>
@@ -57,6 +58,11 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 <p class="m">Python, XGBoost, SHAP, SQL, Streamlit. ROC-AUC 0.703 on the later loans.</p>
 <a href="https://github.com/samyakkasliwal123/credit-risk-analysis">Read the credit risk project</a></div>
 <div class="c" data-max="42" data-t="Loans that defaulted, by risk band" data-u="%" data-r="Low risk,9.1|Medium risk,22.0|High risk,38.3,h"></div></article>
+<article class="p"><div><h3>What it really takes to connect an app to an AI agent</h3>
+<p>Setup takes minutes, but approval can take weeks, and developers often find out late. I built OAuth Compass, a live tool that shows the steps, the hands-on time and the approval wait. It has eight checked guides and uses AI to write new ones, with sources and open questions marked.</p>
+<p class="m">Working product. Next.js, TypeScript, Gemini. The Google figure is an outside estimate; the others are the longest times quoted in official docs, checked December 2026.</p>
+<div class="two"><a href="https://oauth-compass-xi.vercel.app">Try OAuth Compass</a><a href="https://github.com/samyakkasliwal123/oauth-compass">See the code</a></div></div>
+<div class="c" data-max="12" data-t="Approval wait, up to this many weeks" data-u="" data-r="Slack listing,12,h|Google full Drive,6|Notion listing,2"></div></article>
 <article class="p"><div><h3>Why Matiks players stop coming back</h3>
 <p>Only about 14% of this brain-games app's monthly players play on a given day. The biggest gap I found was the broken streak, which goes back to zero with no way to recover. I proposed three fixes, each with a test plan.</p>
 <p class="m">Product teardown, December 2026. Ideas are untested. Not affiliated with Matiks.</p>
@@ -78,7 +84,6 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 <a href="https://github.com/samyakkasliwal123/Meesho-Kirana-Case">Read the Meesho case</a></div>
 <div class="c" data-max="23" data-t="Modelled cost per parcel" data-p="₹" data-u="" data-r="Today,20.00|Dense urban,10.00|Semi-urban,13.36,h|Rural,21.29"></div></article>
 <div class="also"><h3>Also built</h3><ul>
-<li><a href="https://github.com/samyakkasliwal123/oauth-compass">OAuth Compass</a><br>Guides developers through connecting apps such as Slack and Notion, with a source for each claim.</li>
 <li><a href="https://github.com/samyakkasliwal123/TheChauka">The Chauka</a><br>An online store for a homemade snacks brand in Jaipur, from menu to checkout.</li>
 <li><a href="https://github.com/samyakkasliwal123/Ai-Powered-SQL-Generator">AI-powered SQL generator</a><br>Turns questions in plain English into SQL queries.</li></ul></div>
 </div></section>
