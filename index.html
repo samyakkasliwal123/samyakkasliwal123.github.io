@@ -24,8 +24,9 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 .hello{z-index:2;max-width:620px;padding:36px 0 28px}.hello h1{font-size:clamp(60px,8.6vw,118px);line-height:.88}
 .hello p{font-size:clamp(18px,1.7vw,21px);margin-top:22px;max-width:31em}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.go a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid var(--ink);color:var(--ink);font-weight:600;text-decoration:none}.go a:first-child{background:var(--ink);color:var(--bg)}
-.rise{display:flex;align-items:flex-end;gap:14px;margin-right:calc(-1*max(5vw,16px));height:300px}
+.rise{display:flex;align-items:flex-end;gap:14px;margin-right:calc(-1*max(5vw,16px));height:350px}
 .rise div{flex:1;padding:14px 16px;display:flex;flex-direction:column}.rise .n{font-size:clamp(52px,8vw,104px)}.rise small{font-size:15px;line-height:1.35;margin-top:4px}
+.rise{position:relative}.what{position:absolute;left:0;top:0;width:calc(50% - 7px);height:43%;display:flex;align-items:flex-end;padding:0 0 12px;font-weight:600;font-size:clamp(15px,1.4vw,18px);line-height:1.3}
 .r1{height:57%;background:var(--bar)}.r2{height:100%;background:var(--hot);color:#120d0b}
 .cap{padding:14px 0 18px;color:var(--soft);font-size:15px;max-width:60em}
 @media(min-width:900px){header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:40px}nav{grid-column:1/-1}.hello{align-self:center}.rise{height:100%;grid-column:2;grid-row:2/4;margin-top:20px}.cap{grid-column:1}}
@@ -34,9 +35,9 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 <nav aria-label="Main"><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <div class="hello"><h1>Samyak Kasliwal</h1>
 <p>Product and data analyst. I work out why a number moved, then help people act on it. IIT (BHU) Varanasi, 2026.</p>
-<div class="go"><a href="#work">See projects</a><a href="https://www.linkedin.com/in/samyak-kasliwal-4196a724b/">LinkedIn</a><a href="https://github.com/samyakkasliwal123">GitHub</a></div></div>
-<div class="rise" role="img" aria-label="Digital booking adoption rose from 34% in August to 60% in December 2026"><div class="r1"><span class="n">34%</span><small>August 2026</small></div><div class="r2"><span class="n">60%</span><small>December 2026</small></div></div>
-<p class="cap">Share of 16,000 courier partners using digital booking at DTDC. I led the push to get them to adopt it, linking partners with 7 internal teams.</p>
+<div class="go"><a href="#work">See projects</a><a href="https://drive.google.com/file/d/1ZflURjf5dQqBuI4XxkxrV00iWQ8YegJy/view">Resume</a><a href="https://www.linkedin.com/in/samyak-kasliwal-4196a724b/">LinkedIn</a><a href="https://github.com/samyakkasliwal123">GitHub</a></div></div>
+<div class="rise" role="img" aria-label="Courier partners booking parcels digitally at DTDC rose from 34% in August 2026, when I took over, to 60% in December 2026"><p class="what">Courier partners who book parcels digitally, before and after I led the switch</p><div class="r1"><span class="n">34%</span><small>of partners in August 2026, when I took over</small></div><div class="r2"><span class="n">60%</span><small>of partners in December 2026, four months later</small></div></div>
+<p class="cap">At DTDC, a courier company, 16,000 partner outlets book parcels for customers. Many were reluctant to go digital. I led the campaign to bring them on board, linking them with 7 internal teams.</p>
 </header>
 
 <style>
@@ -94,10 +95,11 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px;z-index:2}nav a{color:var(--ink);fo
 </style>
 <section class="band" id="experience"><div class="in"><h2>Experience</h2>
 <div class="j"><div><h3>DTDC</h3><p>Analyst<br>May to Dec 2026</p></div><ul>
-<li>Led the drive to move 16,000 courier partners to digital booking. Adoption rose from 34% to 60% in four months, and booking time at branches fell from 2 hours to 10 minutes.</li>
-<li>Built 4 dashboards covering 441 delivery routes to find underused vehicles. Vehicle use rose from 87% to 95% in six months.</li>
-<li>Surveyed partners on wasted booking slips and helped design a shared-slip system. The pilot had no wasted slips in its first month.</li>
-<li>Grouped partners into 6 performance tiers, and studied booking trends to spot those likely to leave.</li></ul></div>
+<li>Surveyed <b>16,000</b> courier partners nationwide and found that <b>80%</b> lost money on unused booking slips, <b>₹5 crore</b> in all. Helped design shared slips, which had <b>zero</b> losses in a <b>one-month</b> pilot.</li>
+<li>Led the switch to digital booking. The share of partners using it rose from <b>34% to 60%</b> in <b>4 months</b>, time at the branch fell from <b>2 hours to 10 minutes</b>, and operating costs fell by <b>10%</b>.</li>
+<li>Grouped partners into <b>6</b> performance tiers and recommended removing discounts and adding penalties. This brought in <b>₹10 crore</b> of extra revenue in <b>4 months</b>.</li>
+<li>Built <b>4</b> dashboards tracking <b>₹1,600 crore</b> of revenue across <b>441</b> delivery routes. In <b>6 months</b>, vehicle use rose from <b>87% to 95%</b> and revenue per kg by <b>32%</b>.</li>
+<li>Studied booking trends since <b>2018</b> to spot partners likely to leave, supporting the tech team's prediction model (<b>88%</b> accurate). Planned fixes for the <b>6</b> main reasons partners left.</li></ul></div>
 <div class="j"><div><h3>NullAxis.AI</h3><p>AI Developer Intern<br>Feb to May 2026</p></div><ul>
 <li>Built a pipeline that checks energy reports in Excel and flags figures that do not match.</li>
 <li>Built services that clean 5+ file formats and feed recurring reports, with unclear matches sent to an analyst for review.</li></ul></div>
